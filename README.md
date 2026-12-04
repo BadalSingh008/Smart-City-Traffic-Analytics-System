@@ -11,8 +11,14 @@ Frontend/Dashboard: Streamlit
 Data Manipulation: Pandas, NumPy
 Machine Learning: Scikit-Learn (Random Forest, K-Means Clustering)
 Data Visualization: Matplotlib, Seaborn
-# Getting Started
-Install dependencies:
+## Getting Started
+
+1. **Install dependencies:**
+```bash
 pip install -r requirements.txt
-Run the application:
+```
+
+2. **Run the application:**
+```bash
 streamlit run app.py
+```
